@@ -1,4 +1,5 @@
 import { useState } from "react";
+import { Link } from "react-router-dom";
 
 export default function Login() {
   const [formData, setFormData] = useState({
@@ -55,7 +56,7 @@ export default function Login() {
           </button>
         </form>
         <p className="text-sm text-[#4375b2] text-center mt-4">
-          ¿No tienes cuenta? <a href="#" className="text-blue-500">Regístrate</a>
+          ¿No tienes cuenta? <Link to="/register"className="text-blue-500">Regístrate</Link>
         </p>
       </div>
     </div>
